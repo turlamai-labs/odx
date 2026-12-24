@@ -27,7 +27,7 @@ ECU 工具——工作台与刷写器——共用，两座读同一份整车诊�
 ## 安装
 
 ```sh
-raco pkg install git+https://github.com/turlamai/odx.git
+raco pkg install git+https://github.com/turlamai-labs/odx.git
 ```
 
 ## 许可
