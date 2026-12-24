@@ -34,7 +34,7 @@ Neutral surface rules (the family discipline):
 ## Install
 
 ```sh
-raco pkg install git+https://github.com/turlamai/odx.git
+raco pkg install git+https://github.com/turlamai-labs/odx.git
 ```
 
 ## License
